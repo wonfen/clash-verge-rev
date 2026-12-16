@@ -1,14 +1,14 @@
 {
   "name": "Clash Verge Rev Development Environment",
-  "image": "mcr.microsoft.com/devcontainers/base:ubuntu-24.04",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu26.04",
 
   "features": {
     "ghcr.io/devcontainers/features/node:2": {
-      "version": "26.13.1",
-      "pnpmVersion": "12.23.0"
+      "version": "26.15.0",
+      "pnpmVersion": "12.29.0"
     },
     "ghcr.io/devcontainers/features/rust:1": {
-      "version": "1.100.0",
+      "version": "1.100.1",
       "profile": "default"
     },
     "ghcr.io/devcontainers/features/git:1": {},
